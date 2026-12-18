@@ -43,12 +43,3 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
----
-
-<div align="center">
-
-*Quality is not an act, it is a habit.*
-
-![Profile Views](https://komarev.com/ghpvc/?username=MainKay&color=9B8AC4&style=flat-square)
-
-</div>
